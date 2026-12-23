@@ -1,0 +1,7 @@
+{
+  "name": "learn",
+  "version": "0.1.0",
+  "description": "Background skill and memory review after a turn: a port of Hermes Agent's self-improvement loop",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
